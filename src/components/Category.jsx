@@ -21,7 +21,7 @@ const Category = () => {
       <div className='flex flex-col justify-center items-center w-[300px] mx-auto text-center gap-4 hover:scale-105 transition-all duration-300'>
         <PiAirplaneTiltFill className='w-12 h-12'/>
         <h4 className='py-3 font-bold text-blue-900'>Best Fligts</h4>
-        <p className=' mx-auto text-blue-700 font-bold'>Engrossed listening .Park gate sell they west hard for the barton vanity itself is just Usa spacing Asap guys.</p>
+        <p className=' mx-auto text-blue-700 font-bold'>Engrossed hearing .Park gate sell they west hard for the barton vanity itself is just Usa spacing Asap guys.</p>
       </div>
       
       <div className='flex flex-col justify-center items-center w-[300px] mx-auto text-center gap-4 hover:scale-105 transition-all duration-300'>
